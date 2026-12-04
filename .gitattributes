@@ -1,0 +1,6 @@
+# Keep line endings consistent on every operating system
+* text=auto
+/mvnw text eol=lf
+*.cmd text eol=crlf
+
+
