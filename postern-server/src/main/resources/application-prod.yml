@@ -1,0 +1,10 @@
+# Used when SPRING_PROFILES_ACTIVE=prod. Database URL, user and password
+# come from environment variables, never from this file.
+spring:
+  datasource:
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 1
+      connection-timeout: 20000
+      # Neon suspends idle databases after 5 minutes, so recycle connections sooner.
+      max-lifetime: 240000

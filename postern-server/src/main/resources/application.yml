@@ -1,0 +1,16 @@
+server:
+  port: ${PORT:8080}
+  
+spring:
+  application:
+    name: postern-server
+  profiles:
+    default: dev
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
+logging:
+  pattern:
+    level: "%5p [%X{requestId:-}]"
