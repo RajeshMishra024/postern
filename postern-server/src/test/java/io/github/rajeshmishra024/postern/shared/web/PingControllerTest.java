@@ -16,6 +16,6 @@ class PingControllerTest {
     void pingReturnsOk() throws Exception {
         mvc.perform(get("/v1/ping"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.status").value("ok"));
+                .andExpect(jsonPath("$.status").value("nope"));
     }
 }
