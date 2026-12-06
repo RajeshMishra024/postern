@@ -1,5 +1,7 @@
 # Postern
 
+[![CI](https://github.com/RajeshMishra024/postern/actions/workflows/ci.yml/badge.svg)](https://github.com/RajeshMishra024/postern/actions/workflows/ci.yml)
+
 A small, self-hostable feature-flag service. Turn features on or off, and choose who sees them, without redeploying.
 
 > Status: under construction. Milestone M0 (project skeleton) in progress.
