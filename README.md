@@ -30,6 +30,19 @@ Requires Java 25 and Docker.
     curl http://localhost:8080/actuator/health
     curl http://localhost:8080/v1/ping
 
+## Run everything with one command
+
+    docker compose --profile app up --build
+
+This starts PostgreSQL and the app. `docker compose up -d` alone starts only the database.
+
+## Documentation
+
+- [Architecture decisions](docs/adr/): why the project looks the way it does
+- [Decision log](docs/decision-log.md): smaller choices
+- [Interview notes](docs/interview-notes.md): what this project lets me explain
+- [Changelog](CHANGELOG.md)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
