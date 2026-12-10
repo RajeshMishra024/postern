@@ -7,7 +7,7 @@
 
 A small, self-hostable feature-flag service. Turn features on or off, and choose who sees them, without redeploying.
 
-> Status: under construction. Milestone M0 (project skeleton) in progress.
+> Status: under construction. Milestone M0 (foundation) is done: live service, CI and Docker image. Next: M1, the flag evaluation engine.
 
 ## Why
 
