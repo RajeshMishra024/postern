@@ -8,7 +8,7 @@ RUN ./mvnw -B -ntp -pl postern-server -DskipTests package
 
 # ---- Stage 2: run it (small image, JRE only) ----
 FROM eclipse-temurin:25-jre
-LABEL org.opencontainers.image.source="https://github.com/RajeshMishra024/postern"
+LABEL org.opencontainers.image.source="https://github.com/ryzenix/postern"
 
 # Never run as root inside the container.
 RUN useradd --system --uid 10001 postern
