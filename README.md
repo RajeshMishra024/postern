@@ -1,6 +1,6 @@
 # Postern
 
-[![CI](https://github.com/RajeshMishra024/postern/actions/workflows/ci.yml/badge.svg)](https://github.com/RajeshMishra024/postern/actions/workflows/ci.yml)
+[![CI](https://github.com/ryzenix/postern/actions/workflows/ci.yml/badge.svg)](https://github.com/ryzenix/postern/actions/workflows/ci.yml)
 
 **Live API:** https://postern-qbap.onrender.com/actuator/health
 (free hosting: the service sleeps after 15 idle minutes, so the first request can take about a minute)
