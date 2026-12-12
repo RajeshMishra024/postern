@@ -3,6 +3,8 @@
 All notable changes are recorded here, newest first. The format follows Keep a Changelog and the versions follow Semantic Versioning.
 
 ## [Unreleased]
+### Changed
+- The Java package and the Maven group are now `io.github.ryzenix` (the GitHub account was renamed).
 
 ### Added
 - Architecture decision records 0001, 0002, 0003, 0015 and 0016, a decision log and interview notes.
