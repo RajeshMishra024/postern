@@ -1,4 +1,4 @@
-package io.github.rajeshmishra024.postern.shared.error;
+package io.github.ryzenix.postern.shared.error;
 
 public class NotFoundException extends DomainException {
 

@@ -1,4 +1,4 @@
-package io.github.rajeshmishra024.postern.architecture;
+package io.github.ryzenix.postern.architecture;
 
 import org.springframework.web.bind.annotation.RestController;
 
@@ -12,11 +12,11 @@ import com.tngtech.archunit.library.GeneralCodingRules;
 import static com.tngtech.archunit.library.dependencies.SlicesRuleDefinition.slices;
 
 @AnalyzeClasses(
-        packages = "io.github.rajeshmishra024.postern",
+        packages = "io.github.ryzenix.postern",
         importOptions = ImportOption.DoNotIncludeTests.class)
 class ArchitectureTest {
 
-    private static final String BASE = "io.github.rajeshmishra024.postern";
+    private static final String BASE = "io.github.ryzenix.postern";
 
     // The evaluation engine stays plain Java: no Spring, no JPA.
     // (allowEmptyShould: the package does not exist yet; it arrives in milestone M1.)

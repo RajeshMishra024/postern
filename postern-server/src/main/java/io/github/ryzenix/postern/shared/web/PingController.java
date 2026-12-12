@@ -1,4 +1,4 @@
-package io.github.rajeshmishra024.postern.shared.web;
+package io.github.ryzenix.postern.shared.web;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

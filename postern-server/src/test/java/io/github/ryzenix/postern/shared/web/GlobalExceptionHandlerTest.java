@@ -1,11 +1,11 @@
-package io.github.rajeshmishra024.postern.shared.web;
+package io.github.ryzenix.postern.shared.web;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
-import io.github.rajeshmishra024.postern.shared.error.NotFoundException;
+import io.github.ryzenix.postern.shared.error.NotFoundException;
 import org.junit.jupiter.api.Test;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.setup.MockMvcBuilders;

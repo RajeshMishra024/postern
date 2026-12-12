@@ -1,4 +1,4 @@
-package io.github.rajeshmishra024.postern;
+package io.github.ryzenix.postern;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

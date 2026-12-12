@@ -1,4 +1,4 @@
-package io.github.rajeshmishra024.postern;
+package io.github.ryzenix.postern;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import org.junit.jupiter.api.Test;
