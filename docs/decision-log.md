@@ -26,3 +26,5 @@ Small decisions that do not need a full ADR. Big ones live in `docs/adr/`.
 | Container | Multi-stage build, JRE-only runtime, non-root user, JVM capped for 512 MB | Small, safer, fits the free host |
 | Hosting | Render (app) and Neon (database), Singapore, free plans (ADR 0014) | Free, no database expiry, Docker support |
 | Working environment | One reused 2-core GitHub Codespace, stopped after each session | Docker Desktop was too heavy locally; protects free hours |
+
+| Package and group ID | `io.github.ryzenix.postern`, matching the GitHub account | The reverse-domain name follows the account name; renamed before any feature code existed |
