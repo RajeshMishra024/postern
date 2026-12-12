@@ -1,4 +1,4 @@
-package io.github.rajeshmishra024.postern.shared.web;
+package io.github.ryzenix.postern.shared.web;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

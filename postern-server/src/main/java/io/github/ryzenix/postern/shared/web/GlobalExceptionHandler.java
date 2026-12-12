@@ -1,6 +1,6 @@
-package io.github.rajeshmishra024.postern.shared.web;
+package io.github.ryzenix.postern.shared.web;
 
-import io.github.rajeshmishra024.postern.shared.error.DomainException;
+import io.github.ryzenix.postern.shared.error.DomainException;
 import java.net.URI;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

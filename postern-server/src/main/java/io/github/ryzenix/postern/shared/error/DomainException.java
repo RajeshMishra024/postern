@@ -1,4 +1,4 @@
-package io.github.rajeshmishra024.postern.shared.error;
+package io.github.ryzenix.postern.shared.error;
 
 /** Base class for expected business errors. Each carries a stable code and an HTTP status number. */
 public abstract class DomainException extends RuntimeException {

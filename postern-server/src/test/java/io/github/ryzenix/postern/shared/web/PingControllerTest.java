@@ -1,4 +1,4 @@
-package io.github.rajeshmishra024.postern.shared.web;
+package io.github.ryzenix.postern.shared.web;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;

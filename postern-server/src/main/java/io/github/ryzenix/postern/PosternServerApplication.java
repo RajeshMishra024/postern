@@ -1,4 +1,4 @@
-package io.github.rajeshmishra024.postern;
+package io.github.ryzenix.postern;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
